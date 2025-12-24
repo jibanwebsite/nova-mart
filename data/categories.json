@@ -1,0 +1,51 @@
+[
+  {
+    "id": "c_apparel",
+    "name": "Apparel",
+    "slug": "apparel",
+    "image": "assets/products/cat-apparel.svg",
+    "description": "Everyday essentials and seasonal staples."
+  },
+  {
+    "id": "c_electronics",
+    "name": "Electronics",
+    "slug": "electronics",
+    "image": "assets/products/cat-electronics.svg",
+    "description": "Gear that keeps up with your day."
+  },
+  {
+    "id": "c_home",
+    "name": "Home & Kitchen",
+    "slug": "home-kitchen",
+    "image": "assets/products/cat-home.svg",
+    "description": "Small upgrades with big comfort."
+  },
+  {
+    "id": "c_beauty",
+    "name": "Beauty",
+    "slug": "beauty",
+    "image": "assets/products/cat-beauty.svg",
+    "description": "Simple routines, better feel."
+  },
+  {
+    "id": "c_sports",
+    "name": "Sports & Outdoors",
+    "slug": "sports-outdoors",
+    "image": "assets/products/cat-sports.svg",
+    "description": "Move more, worry less."
+  },
+  {
+    "id": "c_accessories",
+    "name": "Accessories",
+    "slug": "accessories",
+    "image": "assets/products/cat-accessories.svg",
+    "description": "Finish the look, carry the day."
+  },
+  {
+    "id": "c_kids",
+    "name": "Kids",
+    "slug": "kids",
+    "image": "assets/products/cat-kids.svg",
+    "description": "Play-ready favorites for little ones."
+  }
+]

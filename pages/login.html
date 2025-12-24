@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" class="h-full">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Log in to your local demo account.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Log in — NovaMart">
+<meta property="og:description" content="Log in to your local demo account.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/placeholder-product.svg">
+<meta property="og:url" content="index.html">
+<link rel="icon" href="../assets/logo.svg">
+<title>Log in — NovaMart</title>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          brand: {
+            50: '#eff6ff',
+            100: '#dbeafe',
+            200: '#bfdbfe',
+            300: '#93c5fd',
+            400: '#60a5fa',
+            500: '#3b82f6',
+            600: '#2563eb',
+            700: '#1d4ed8',
+            800: '#1e40af',
+            900: '#1e3a8a',
+            950: '#172554'
+          }
+        }
+      }
+    }
+  }
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  /* Minimal utilities missing from CDN core in some environments */
+  .line-clamp-1{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1}
+  .line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+  @media (prefers-reduced-motion: reduce){html:focus-within{scroll-behavior:auto}*,*::before,*::after{animation-duration:0.001ms!important;animation-iteration-count:1!important;transition-duration:0.001ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+  <div id="app-header"></div>
+
+  <main id="main" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <div id="breadcrumbs" class="mb-4"></div>
+
+<div class="grid lg:grid-cols-2 gap-6">
+  <section class="rounded-3xl border border-slate-200/70 dark:border-slate-800 bg-white dark:bg-slate-900 p-8">
+    <h1 class="text-2xl font-extrabold" data-i18n="nav.login">Log in</h1>
+    <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Use a test account or create a new one.</p>
+
+    <form id="login-form" class="mt-6 space-y-4">
+      <div>
+        <label class="text-xs font-bold text-slate-600 dark:text-slate-300" for="email" data-i18n="auth.email">Email</label>
+        <input id="email" type="email" required class="mt-1 w-full rounded-2xl border border-slate-200/70 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-400" placeholder="user@demo.com">
+      </div>
+      <div>
+        <label class="text-xs font-bold text-slate-600 dark:text-slate-300" for="password" data-i18n="auth.password">Password</label>
+        <input id="password" type="password" required class="mt-1 w-full rounded-2xl border border-slate-200/70 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-400" placeholder="User123">
+      </div>
+
+      <div class="flex items-center justify-between gap-3">
+        <a id="forgot" href="#" class="text-sm font-semibold text-brand-700 hover:text-brand-800 dark:text-brand-300 dark:hover:text-brand-200 focus:outline-none focus:ring-2 focus:ring-brand-400 rounded-lg px-1" data-i18n="auth.forgot">Forgot password?</a>
+        <a href="signup.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white focus:outline-none focus:ring-2 focus:ring-brand-400 rounded-lg px-1">Create account</a>
+      </div>
+
+      <button type="submit" class="w-full px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold focus:outline-none focus:ring-2 focus:ring-brand-400" data-i18n="nav.login">Log in</button>
+    </form>
+  </section>
+
+  <aside class="rounded-3xl border border-slate-200/70 dark:border-slate-800 bg-white dark:bg-slate-900 p-8">
+    <h2 class="text-lg font-extrabold">Demo accounts</h2>
+    <div class="mt-4 grid gap-3">
+      <div class="rounded-2xl bg-slate-50 dark:bg-slate-800 p-4">
+        <p class="text-sm font-extrabold">User</p>
+        <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">user@demo.com / User123</p>
+      </div>
+      <div class="rounded-2xl bg-slate-50 dark:bg-slate-800 p-4">
+        <p class="text-sm font-extrabold">Admin</p>
+        <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">admin@demo.com / Admin123</p>
+        <p class="mt-2 text-xs text-slate-500">Admin dashboard is available at <a class="underline" href="admin-login.html">Admin login</a>.</p>
+      </div>
+    </div>
+
+    <div class="mt-6 rounded-2xl border border-slate-200/70 dark:border-slate-800 p-4">
+      <p class="text-sm font-extrabold">Security note</p>
+      <p class="mt-2 text-xs text-slate-500">Passwords are stored locally using a lightweight hashing fallback (demo only). Do not use for real authentication.</p>
+    </div>
+  </aside>
+</div>
+  </main>
+
+  <div id="app-footer"></div>
+  <div id="app-overlays"></div>
+
+  <noscript>
+    <div class="max-w-2xl mx-auto my-10 p-6 rounded-2xl bg-rose-50 text-rose-900 border border-rose-200">
+      This demo requires JavaScript to run.
+    </div>
+  </noscript>
+
+  <script src="../js/utils.js" defer></script>
+<script src="../js/storage.js" defer></script>
+<script src="../js/state.js" defer></script>
+<script src="../js/data-embedded.js" defer></script>
+<script src="../js/api.js" defer></script>
+<script src="../js/i18n.js" defer></script>
+<script src="../js/currency.js" defer></script>
+<script src="../js/ui.js" defer></script>
+<script src="../js/router.js" defer></script>
+<script src="../js/components.js" defer></script>
+<script src="../js/app.js" defer></script>
+<script src="../js/pages/login.js" defer></script>
+</body>
+</html>

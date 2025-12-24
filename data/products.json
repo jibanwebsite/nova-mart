@@ -1,0 +1,2479 @@
+[
+  {
+    "id": "p001",
+    "sku": "NM-P001",
+    "slug": "cloudsoft-tee",
+    "name": "CloudSoft Tee",
+    "categoryId": "c_apparel",
+    "priceUSD": 24.0,
+    "compareAtUSD": 30.82,
+    "currencyBase": "USD",
+    "badges": [
+      "Sale"
+    ],
+    "rating": 4.5,
+    "reviewCount": 18,
+    "stock": 36,
+    "trackInventory": true,
+    "description": "Ultra-soft everyday tee with a clean drape.",
+    "highlights": [
+      "Breathable cotton blend",
+      "Tag-free neckline",
+      "Pre-shrunk"
+    ],
+    "specs": {
+      "Material": "60% cotton / 40% modal",
+      "Fit": "Regular",
+      "Care": "Machine wash cold"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#111827"
+        },
+        {
+          "name": "Oat",
+          "hex": "#e7e5e4"
+        },
+        {
+          "name": "Ocean",
+          "hex": "#0ea5e9"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    "images": [
+      "assets/products/p001-1.svg",
+      "assets/products/p001-2.svg"
+    ],
+    "tags": [
+      "apparel",
+      "apparel",
+      "classic"
+    ],
+    "createdAt": "2025-12-16"
+  },
+  {
+    "id": "p002",
+    "sku": "NM-P002",
+    "slug": "weekender-hoodie",
+    "name": "Weekender Hoodie",
+    "categoryId": "c_apparel",
+    "priceUSD": 58.0,
+    "compareAtUSD": 66.68,
+    "currencyBase": "USD",
+    "badges": [
+      "Sale"
+    ],
+    "rating": 3.8,
+    "reviewCount": 67,
+    "stock": 82,
+    "trackInventory": true,
+    "description": "Midweight hoodie built for errands and couch days.",
+    "highlights": [
+      "Brushed fleece interior",
+      "Kangaroo pocket",
+      "Durable rib cuffs"
+    ],
+    "specs": {
+      "Material": "Cotton/poly fleece",
+      "Fit": "Relaxed",
+      "Care": "Machine wash"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#111827"
+        },
+        {
+          "name": "Oat",
+          "hex": "#e7e5e4"
+        },
+        {
+          "name": "Ocean",
+          "hex": "#0ea5e9"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    "images": [
+      "assets/products/p002-1.svg",
+      "assets/products/p002-2.svg"
+    ],
+    "tags": [
+      "apparel",
+      "apparel",
+      "classic"
+    ],
+    "createdAt": "2025-10-14"
+  },
+  {
+    "id": "p003",
+    "sku": "NM-P003",
+    "slug": "motion-joggers",
+    "name": "Motion Joggers",
+    "categoryId": "c_apparel",
+    "priceUSD": 48.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "Bestseller"
+    ],
+    "rating": 4.7,
+    "reviewCount": 13,
+    "stock": 25,
+    "trackInventory": true,
+    "description": "Stretch joggers with a tapered leg and zip pocket.",
+    "highlights": [
+      "4-way stretch",
+      "Zip security pocket",
+      "Elastic cuff"
+    ],
+    "specs": {
+      "Material": "Poly/spandex",
+      "Fit": "Tapered",
+      "Care": "Machine wash"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#111827"
+        },
+        {
+          "name": "Oat",
+          "hex": "#e7e5e4"
+        },
+        {
+          "name": "Ocean",
+          "hex": "#0ea5e9"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    "images": [
+      "assets/products/p003-1.svg",
+      "assets/products/p003-2.svg",
+      "assets/products/p003-3.svg"
+    ],
+    "tags": [
+      "apparel",
+      "apparel",
+      "classic"
+    ],
+    "createdAt": "2025-09-18"
+  },
+  {
+    "id": "p004",
+    "sku": "NM-P004",
+    "slug": "everyday-socks-6-pack",
+    "name": "Everyday Socks (6-pack)",
+    "categoryId": "c_apparel",
+    "priceUSD": 18.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 3.9,
+    "reviewCount": 228,
+    "stock": 38,
+    "trackInventory": true,
+    "description": "Cushioned crew socks for all-day comfort.",
+    "highlights": [
+      "Reinforced heel/toe",
+      "Arch support",
+      "Moisture-wicking"
+    ],
+    "specs": {
+      "Material": "Cotton blend",
+      "Length": "Crew",
+      "Pack": "6 pairs"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#111827"
+        },
+        {
+          "name": "Oat",
+          "hex": "#e7e5e4"
+        },
+        {
+          "name": "Ocean",
+          "hex": "#0ea5e9"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    "images": [
+      "assets/products/p004-1.svg",
+      "assets/products/p004-2.svg",
+      "assets/products/p004-3.svg"
+    ],
+    "tags": [
+      "apparel",
+      "apparel",
+      "classic"
+    ],
+    "createdAt": "2025-10-10"
+  },
+  {
+    "id": "p005",
+    "sku": "NM-P005",
+    "slug": "city-bomber-jacket",
+    "name": "City Bomber Jacket",
+    "categoryId": "c_apparel",
+    "priceUSD": 89.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "Bestseller"
+    ],
+    "rating": 4.7,
+    "reviewCount": 170,
+    "stock": 51,
+    "trackInventory": true,
+    "description": "Lightweight bomber with a water-resistant finish.",
+    "highlights": [
+      "Water-resistant shell",
+      "Inside pocket",
+      "Smooth lining"
+    ],
+    "specs": {
+      "Material": "Nylon shell",
+      "Fit": "Regular",
+      "Care": "Spot clean"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#111827"
+        },
+        {
+          "name": "Oat",
+          "hex": "#e7e5e4"
+        },
+        {
+          "name": "Ocean",
+          "hex": "#0ea5e9"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    "images": [
+      "assets/products/p005-1.svg",
+      "assets/products/p005-2.svg"
+    ],
+    "tags": [
+      "apparel",
+      "apparel",
+      "classic"
+    ],
+    "createdAt": "2025-12-04"
+  },
+  {
+    "id": "p006",
+    "sku": "NM-P006",
+    "slug": "linen-blend-shirt",
+    "name": "Linen Blend Shirt",
+    "categoryId": "c_apparel",
+    "priceUSD": 44.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "Bestseller"
+    ],
+    "rating": 4.7,
+    "reviewCount": 233,
+    "stock": 12,
+    "trackInventory": true,
+    "description": "Easy-going button-up with airy texture.",
+    "highlights": [
+      "Breathable weave",
+      "Button-down collar",
+      "Rounded hem"
+    ],
+    "specs": {
+      "Material": "Linen/cotton",
+      "Fit": "Regular",
+      "Care": "Machine wash"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#111827"
+        },
+        {
+          "name": "Oat",
+          "hex": "#e7e5e4"
+        },
+        {
+          "name": "Ocean",
+          "hex": "#0ea5e9"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    "images": [
+      "assets/products/p006-1.svg",
+      "assets/products/p006-2.svg",
+      "assets/products/p006-3.svg"
+    ],
+    "tags": [
+      "apparel",
+      "apparel",
+      "classic"
+    ],
+    "createdAt": "2025-10-17"
+  },
+  {
+    "id": "p007",
+    "sku": "NM-P007",
+    "slug": "classic-denim",
+    "name": "Classic Denim",
+    "categoryId": "c_apparel",
+    "priceUSD": 64.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.6,
+    "reviewCount": 186,
+    "stock": 82,
+    "trackInventory": true,
+    "description": "Everyday denim with a touch of stretch.",
+    "highlights": [
+      "Comfort stretch",
+      "Mid rise",
+      "Five-pocket"
+    ],
+    "specs": {
+      "Material": "Denim w/ elastane",
+      "Fit": "Straight",
+      "Care": "Machine wash"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#111827"
+        },
+        {
+          "name": "Oat",
+          "hex": "#e7e5e4"
+        },
+        {
+          "name": "Ocean",
+          "hex": "#0ea5e9"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    "images": [
+      "assets/products/p007-1.svg",
+      "assets/products/p007-2.svg"
+    ],
+    "tags": [
+      "apparel",
+      "apparel",
+      "classic"
+    ],
+    "createdAt": "2025-05-02"
+  },
+  {
+    "id": "p008",
+    "sku": "NM-P008",
+    "slug": "aurora-wireless-earbuds",
+    "name": "Aurora Wireless Earbuds",
+    "categoryId": "c_electronics",
+    "priceUSD": 79.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.5,
+    "reviewCount": 154,
+    "stock": 46,
+    "trackInventory": true,
+    "description": "Noise-reducing earbuds with crisp, punchy audio.",
+    "highlights": [
+      "Bluetooth 5.x",
+      "Charging case",
+      "Touch controls"
+    ],
+    "specs": {
+      "Battery": "Up to 6h (buds)",
+      "Case": "Up to 24h",
+      "Water": "IPX4"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Silver",
+          "hex": "#cbd5e1"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p008-1.svg",
+      "assets/products/p008-2.svg"
+    ],
+    "tags": [
+      "electronics",
+      "electronics",
+      "classic"
+    ],
+    "createdAt": "2025-09-13"
+  },
+  {
+    "id": "p009",
+    "sku": "NM-P009",
+    "slug": "pulse-smartwatch",
+    "name": "Pulse Smartwatch",
+    "categoryId": "c_electronics",
+    "priceUSD": 129.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.1,
+    "reviewCount": 66,
+    "stock": 77,
+    "trackInventory": true,
+    "description": "Fitness-first watch with heart-rate and sleep tracking.",
+    "highlights": [
+      "Heart-rate sensor",
+      "SpO2 estimate",
+      "Workout modes"
+    ],
+    "specs": {
+      "Battery": "Up to 7 days",
+      "Water": "5 ATM",
+      "Connectivity": "Bluetooth"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Silver",
+          "hex": "#cbd5e1"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p009-1.svg",
+      "assets/products/p009-2.svg"
+    ],
+    "tags": [
+      "electronics",
+      "electronics",
+      "classic"
+    ],
+    "createdAt": "2025-07-13"
+  },
+  {
+    "id": "p010",
+    "sku": "NM-P010",
+    "slug": "luma-desk-lamp",
+    "name": "Luma Desk Lamp",
+    "categoryId": "c_electronics",
+    "priceUSD": 39.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.3,
+    "reviewCount": 79,
+    "stock": 76,
+    "trackInventory": true,
+    "description": "Adjustable LED lamp with warm-to-cool color temps.",
+    "highlights": [
+      "Touch dimmer",
+      "USB-C power",
+      "Flicker-free"
+    ],
+    "specs": {
+      "Brightness": "Up to 400 lm",
+      "Color temp": "3000K–6500K",
+      "Power": "USB-C"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Silver",
+          "hex": "#cbd5e1"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p010-1.svg",
+      "assets/products/p010-2.svg"
+    ],
+    "tags": [
+      "electronics",
+      "electronics",
+      "classic"
+    ],
+    "createdAt": "2025-11-19"
+  },
+  {
+    "id": "p011",
+    "sku": "NM-P011",
+    "slug": "nova-portable-speaker",
+    "name": "Nova Portable Speaker",
+    "categoryId": "c_electronics",
+    "priceUSD": 59.0,
+    "compareAtUSD": 67.26,
+    "currencyBase": "USD",
+    "badges": [
+      "Sale"
+    ],
+    "rating": 4.4,
+    "reviewCount": 35,
+    "stock": 19,
+    "trackInventory": true,
+    "description": "Compact speaker with big bass for its size.",
+    "highlights": [
+      "Stereo pairing",
+      "12h battery",
+      "USB-C"
+    ],
+    "specs": {
+      "Battery": "Up to 12h",
+      "Weight": "540g",
+      "Water": "IPX5"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Silver",
+          "hex": "#cbd5e1"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p011-1.svg",
+      "assets/products/p011-2.svg"
+    ],
+    "tags": [
+      "electronics",
+      "electronics",
+      "classic"
+    ],
+    "createdAt": "2025-08-27"
+  },
+  {
+    "id": "p012",
+    "sku": "NM-P012",
+    "slug": "magcharge-power-bank",
+    "name": "MagCharge Power Bank",
+    "categoryId": "c_electronics",
+    "priceUSD": 49.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "New"
+    ],
+    "rating": 4.4,
+    "reviewCount": 153,
+    "stock": 6,
+    "trackInventory": true,
+    "description": "Slim 10,000mAh power bank with fast charging.",
+    "highlights": [
+      "PD fast charge",
+      "USB-C + USB-A",
+      "LED indicator"
+    ],
+    "specs": {
+      "Capacity": "10,000mAh",
+      "Output": "20W PD",
+      "Ports": "USB-C/USB-A"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Silver",
+          "hex": "#cbd5e1"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p012-1.svg",
+      "assets/products/p012-2.svg"
+    ],
+    "tags": [
+      "electronics",
+      "electronics",
+      "featured"
+    ],
+    "createdAt": "2025-09-28"
+  },
+  {
+    "id": "p013",
+    "sku": "NM-P013",
+    "slug": "keypro-mechanical-keyboard",
+    "name": "KeyPro Mechanical Keyboard",
+    "categoryId": "c_electronics",
+    "priceUSD": 109.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 3.9,
+    "reviewCount": 123,
+    "stock": 5,
+    "trackInventory": true,
+    "description": "Hot-swappable mechanical keyboard with quiet switches.",
+    "highlights": [
+      "Hot-swappable",
+      "RGB backlight",
+      "USB-C"
+    ],
+    "specs": {
+      "Layout": "75%",
+      "Switch": "Tactile",
+      "Keycaps": "PBT"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Silver",
+          "hex": "#cbd5e1"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p013-1.svg",
+      "assets/products/p013-2.svg"
+    ],
+    "tags": [
+      "electronics",
+      "electronics",
+      "classic"
+    ],
+    "createdAt": "2025-11-27"
+  },
+  {
+    "id": "p014",
+    "sku": "NM-P014",
+    "slug": "vision-4k-action-cam",
+    "name": "Vision 4K Action Cam",
+    "categoryId": "c_electronics",
+    "priceUSD": 149.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "New"
+    ],
+    "rating": 4.8,
+    "reviewCount": 88,
+    "stock": 69,
+    "trackInventory": true,
+    "description": "Pocket camera for rides, hikes, and water splashes.",
+    "highlights": [
+      "4K recording",
+      "Stabilization",
+      "Waterproof case"
+    ],
+    "specs": {
+      "Resolution": "4K/60",
+      "Stabilization": "EIS",
+      "Water": "30m w/case"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Silver",
+          "hex": "#cbd5e1"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p014-1.svg",
+      "assets/products/p014-2.svg"
+    ],
+    "tags": [
+      "electronics",
+      "electronics",
+      "featured"
+    ],
+    "createdAt": "2025-08-21"
+  },
+  {
+    "id": "p015",
+    "sku": "NM-P015",
+    "slug": "brewmate-french-press",
+    "name": "BrewMate French Press",
+    "categoryId": "c_home",
+    "priceUSD": 32.0,
+    "compareAtUSD": 37.13,
+    "currencyBase": "USD",
+    "badges": [
+      "Bestseller",
+      "Sale"
+    ],
+    "rating": 3.8,
+    "reviewCount": 104,
+    "stock": 44,
+    "trackInventory": true,
+    "description": "Stainless French press for bold, rich coffee.",
+    "highlights": [
+      "Double-wall insulation",
+      "Easy-clean filter",
+      "1L capacity"
+    ],
+    "specs": {
+      "Capacity": "1L",
+      "Material": "Stainless steel",
+      "Dishwasher": "Yes"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Stone",
+          "hex": "#a8a29e"
+        },
+        {
+          "name": "Sage",
+          "hex": "#86efac"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p015-1.svg",
+      "assets/products/p015-2.svg"
+    ],
+    "tags": [
+      "home",
+      "home-kitchen",
+      "classic"
+    ],
+    "createdAt": "2025-04-18"
+  },
+  {
+    "id": "p016",
+    "sku": "NM-P016",
+    "slug": "stoneware-dinner-set-16pc",
+    "name": "StoneWare Dinner Set (16pc)",
+    "categoryId": "c_home",
+    "priceUSD": 84.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "New"
+    ],
+    "rating": 4.6,
+    "reviewCount": 208,
+    "stock": 65,
+    "trackInventory": true,
+    "description": "Clean, modern dinnerware for everyday meals.",
+    "highlights": [
+      "Microwave safe",
+      "Stackable",
+      "Scratch-resistant glaze"
+    ],
+    "specs": {
+      "Pieces": "16",
+      "Material": "Stoneware",
+      "Dishwasher": "Yes"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Stone",
+          "hex": "#a8a29e"
+        },
+        {
+          "name": "Sage",
+          "hex": "#86efac"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p016-1.svg",
+      "assets/products/p016-2.svg"
+    ],
+    "tags": [
+      "home",
+      "home-kitchen",
+      "featured"
+    ],
+    "createdAt": "2025-05-01"
+  },
+  {
+    "id": "p017",
+    "sku": "NM-P017",
+    "slug": "aeroblend-blender",
+    "name": "AeroBlend Blender",
+    "categoryId": "c_home",
+    "priceUSD": 72.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.4,
+    "reviewCount": 198,
+    "stock": 44,
+    "trackInventory": true,
+    "description": "Smoothies, sauces, and crushed ice—without the fuss.",
+    "highlights": [
+      "700W motor",
+      "2 speed + pulse",
+      "BPA-free jar"
+    ],
+    "specs": {
+      "Power": "700W",
+      "Capacity": "1.5L",
+      "Blade": "Stainless steel"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Stone",
+          "hex": "#a8a29e"
+        },
+        {
+          "name": "Sage",
+          "hex": "#86efac"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p017-1.svg",
+      "assets/products/p017-2.svg",
+      "assets/products/p017-3.svg"
+    ],
+    "tags": [
+      "home",
+      "home-kitchen",
+      "classic"
+    ],
+    "createdAt": "2025-10-28"
+  },
+  {
+    "id": "p018",
+    "sku": "NM-P018",
+    "slug": "cozythrow-blanket",
+    "name": "CozyThrow Blanket",
+    "categoryId": "c_home",
+    "priceUSD": 36.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "New"
+    ],
+    "rating": 3.9,
+    "reviewCount": 17,
+    "stock": 34,
+    "trackInventory": true,
+    "description": "Waffle-knit throw that’s soft and breathable.",
+    "highlights": [
+      "Lightweight warmth",
+      "OEKO-TEX fabric",
+      "Machine washable"
+    ],
+    "specs": {
+      "Size": "50x60 in",
+      "Material": "Cotton blend",
+      "Care": "Machine wash"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Stone",
+          "hex": "#a8a29e"
+        },
+        {
+          "name": "Sage",
+          "hex": "#86efac"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p018-1.svg",
+      "assets/products/p018-2.svg",
+      "assets/products/p018-3.svg"
+    ],
+    "tags": [
+      "home",
+      "home-kitchen",
+      "featured"
+    ],
+    "createdAt": "2025-05-07"
+  },
+  {
+    "id": "p019",
+    "sku": "NM-P019",
+    "slug": "scented-soy-candle-trio",
+    "name": "Scented Soy Candle Trio",
+    "categoryId": "c_home",
+    "priceUSD": 28.0,
+    "compareAtUSD": 34.2,
+    "currencyBase": "USD",
+    "badges": [
+      "Sale"
+    ],
+    "rating": 3.8,
+    "reviewCount": 96,
+    "stock": 8,
+    "trackInventory": true,
+    "description": "Three clean-burning candles with modern scents.",
+    "highlights": [
+      "Soy wax",
+      "Cotton wick",
+      "~25h each"
+    ],
+    "specs": {
+      "Count": "3",
+      "Burn time": "~25h each",
+      "Wax": "Soy"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Stone",
+          "hex": "#a8a29e"
+        },
+        {
+          "name": "Sage",
+          "hex": "#86efac"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p019-1.svg",
+      "assets/products/p019-2.svg",
+      "assets/products/p019-3.svg"
+    ],
+    "tags": [
+      "home",
+      "home-kitchen",
+      "classic"
+    ],
+    "createdAt": "2025-08-25"
+  },
+  {
+    "id": "p020",
+    "sku": "NM-P020",
+    "slug": "chefedge-knife-8in",
+    "name": "ChefEdge Knife (8in)",
+    "categoryId": "c_home",
+    "priceUSD": 42.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.7,
+    "reviewCount": 60,
+    "stock": 25,
+    "trackInventory": true,
+    "description": "Everyday chef’s knife with balanced weight.",
+    "highlights": [
+      "High-carbon steel",
+      "Ergonomic handle",
+      "Edge guard included"
+    ],
+    "specs": {
+      "Blade": "8 in",
+      "Steel": "High-carbon",
+      "Care": "Hand wash"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Stone",
+          "hex": "#a8a29e"
+        },
+        {
+          "name": "Sage",
+          "hex": "#86efac"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p020-1.svg",
+      "assets/products/p020-2.svg"
+    ],
+    "tags": [
+      "home",
+      "home-kitchen",
+      "classic"
+    ],
+    "createdAt": "2025-07-12"
+  },
+  {
+    "id": "p021",
+    "sku": "NM-P021",
+    "slug": "hydrosteel-water-bottle",
+    "name": "HydroSteel Water Bottle",
+    "categoryId": "c_home",
+    "priceUSD": 24.0,
+    "compareAtUSD": 27.54,
+    "currencyBase": "USD",
+    "badges": [
+      "Sale"
+    ],
+    "rating": 3.9,
+    "reviewCount": 115,
+    "stock": 18,
+    "trackInventory": true,
+    "description": "Insulated bottle that keeps drinks cold for hours.",
+    "highlights": [
+      "Double-wall vacuum",
+      "Leakproof lid",
+      "Fits cup holders"
+    ],
+    "specs": {
+      "Capacity": "24 oz",
+      "Cold": "Up to 24h",
+      "Hot": "Up to 12h"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Stone",
+          "hex": "#a8a29e"
+        },
+        {
+          "name": "Sage",
+          "hex": "#86efac"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p021-1.svg",
+      "assets/products/p021-2.svg"
+    ],
+    "tags": [
+      "home",
+      "home-kitchen",
+      "classic"
+    ],
+    "createdAt": "2025-05-15"
+  },
+  {
+    "id": "p022",
+    "sku": "NM-P022",
+    "slug": "glow-c-vitamin-serum",
+    "name": "Glow C Vitamin Serum",
+    "categoryId": "c_beauty",
+    "priceUSD": 22.0,
+    "compareAtUSD": 27.79,
+    "currencyBase": "USD",
+    "badges": [
+      "Bestseller",
+      "Sale"
+    ],
+    "rating": 4.8,
+    "reviewCount": 125,
+    "stock": 75,
+    "trackInventory": true,
+    "description": "Brightening serum with vitamin C + hyaluronic acid.",
+    "highlights": [
+      "Lightweight",
+      "Fragrance-free",
+      "Derm-tested"
+    ],
+    "specs": {
+      "Size": "30 ml",
+      "Skin": "All types",
+      "Use": "AM"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Default",
+          "hex": "#fda4af"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p022-1.svg",
+      "assets/products/p022-2.svg"
+    ],
+    "tags": [
+      "beauty",
+      "beauty",
+      "classic"
+    ],
+    "createdAt": "2025-05-21"
+  },
+  {
+    "id": "p023",
+    "sku": "NM-P023",
+    "slug": "calm-cleanser",
+    "name": "Calm Cleanser",
+    "categoryId": "c_beauty",
+    "priceUSD": 16.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "Bestseller"
+    ],
+    "rating": 4.1,
+    "reviewCount": 116,
+    "stock": 32,
+    "trackInventory": true,
+    "description": "Gentle cleanser that rinses clean without tightness.",
+    "highlights": [
+      "pH-balanced",
+      "No SLS",
+      "Non-stripping"
+    ],
+    "specs": {
+      "Size": "150 ml",
+      "Skin": "Sensitive",
+      "Use": "AM/PM"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Default",
+          "hex": "#fda4af"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p023-1.svg",
+      "assets/products/p023-2.svg"
+    ],
+    "tags": [
+      "beauty",
+      "beauty",
+      "classic"
+    ],
+    "createdAt": "2025-10-18"
+  },
+  {
+    "id": "p024",
+    "sku": "NM-P024",
+    "slug": "daily-spf-50",
+    "name": "Daily SPF 50",
+    "categoryId": "c_beauty",
+    "priceUSD": 19.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.8,
+    "reviewCount": 212,
+    "stock": 59,
+    "trackInventory": true,
+    "description": "Broad spectrum SPF with a sheer finish.",
+    "highlights": [
+      "SPF 50",
+      "No white cast",
+      "Water-resistant"
+    ],
+    "specs": {
+      "Size": "50 ml",
+      "Finish": "Sheer",
+      "Water": "80 min"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Default",
+          "hex": "#fda4af"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p024-1.svg",
+      "assets/products/p024-2.svg",
+      "assets/products/p024-3.svg"
+    ],
+    "tags": [
+      "beauty",
+      "beauty",
+      "classic"
+    ],
+    "createdAt": "2025-10-10"
+  },
+  {
+    "id": "p025",
+    "sku": "NM-P025",
+    "slug": "silksleep-hair-mask",
+    "name": "SilkSleep Hair Mask",
+    "categoryId": "c_beauty",
+    "priceUSD": 18.0,
+    "compareAtUSD": 21.21,
+    "currencyBase": "USD",
+    "badges": [
+      "New",
+      "Sale"
+    ],
+    "rating": 4.0,
+    "reviewCount": 26,
+    "stock": 74,
+    "trackInventory": true,
+    "description": "Deep-conditioning mask for smooth, shiny hair.",
+    "highlights": [
+      "Damage repair",
+      "Light scent",
+      "5-min treatment"
+    ],
+    "specs": {
+      "Size": "200 ml",
+      "Hair": "All",
+      "Use": "Weekly"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Default",
+          "hex": "#fda4af"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p025-1.svg",
+      "assets/products/p025-2.svg",
+      "assets/products/p025-3.svg"
+    ],
+    "tags": [
+      "beauty",
+      "beauty",
+      "featured"
+    ],
+    "createdAt": "2025-08-16"
+  },
+  {
+    "id": "p026",
+    "sku": "NM-P026",
+    "slug": "hydra-hand-cream",
+    "name": "Hydra Hand Cream",
+    "categoryId": "c_beauty",
+    "priceUSD": 12.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "New",
+      "Bestseller"
+    ],
+    "rating": 3.9,
+    "reviewCount": 59,
+    "stock": 3,
+    "trackInventory": true,
+    "description": "Fast-absorbing cream for dry hands.",
+    "highlights": [
+      "Non-greasy",
+      "Shea butter",
+      "Travel size"
+    ],
+    "specs": {
+      "Size": "75 ml",
+      "Scent": "Light",
+      "Use": "Daily"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Default",
+          "hex": "#fda4af"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p026-1.svg",
+      "assets/products/p026-2.svg"
+    ],
+    "tags": [
+      "beauty",
+      "beauty",
+      "featured"
+    ],
+    "createdAt": "2025-12-14"
+  },
+  {
+    "id": "p027",
+    "sku": "NM-P027",
+    "slug": "aroma-bath-salts",
+    "name": "Aroma Bath Salts",
+    "categoryId": "c_beauty",
+    "priceUSD": 14.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.5,
+    "reviewCount": 119,
+    "stock": 77,
+    "trackInventory": true,
+    "description": "Mineral salts for a relaxing soak.",
+    "highlights": [
+      "Epsom salt",
+      "Lavender blend",
+      "Resealable pouch"
+    ],
+    "specs": {
+      "Size": "500 g",
+      "Scent": "Lavender",
+      "Use": "Soak"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Default",
+          "hex": "#fda4af"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p027-1.svg",
+      "assets/products/p027-2.svg",
+      "assets/products/p027-3.svg"
+    ],
+    "tags": [
+      "beauty",
+      "beauty",
+      "classic"
+    ],
+    "createdAt": "2025-09-14"
+  },
+  {
+    "id": "p028",
+    "sku": "NM-P028",
+    "slug": "tinted-lip-balm",
+    "name": "Tinted Lip Balm",
+    "categoryId": "c_beauty",
+    "priceUSD": 10.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "Bestseller"
+    ],
+    "rating": 3.9,
+    "reviewCount": 177,
+    "stock": 45,
+    "trackInventory": true,
+    "description": "Hydrating balm with a subtle tint for everyday wear.",
+    "highlights": [
+      "Sheer color",
+      "Vitamin E",
+      "Pocket-friendly"
+    ],
+    "specs": {
+      "Size": "4.5 g",
+      "Finish": "Sheer",
+      "Use": "Anytime"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Default",
+          "hex": "#fda4af"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p028-1.svg",
+      "assets/products/p028-2.svg",
+      "assets/products/p028-3.svg"
+    ],
+    "tags": [
+      "beauty",
+      "beauty",
+      "classic"
+    ],
+    "createdAt": "2025-10-31"
+  },
+  {
+    "id": "p029",
+    "sku": "NM-P029",
+    "slug": "trailflex-running-shoes",
+    "name": "TrailFlex Running Shoes",
+    "categoryId": "c_sports",
+    "priceUSD": 96.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "Bestseller"
+    ],
+    "rating": 4.4,
+    "reviewCount": 45,
+    "stock": 13,
+    "trackInventory": true,
+    "description": "Cushioned shoes designed for mixed terrain.",
+    "highlights": [
+      "Grippy outsole",
+      "Breathable upper",
+      "Responsive foam"
+    ],
+    "specs": {
+      "Drop": "8mm",
+      "Weight": "~280g",
+      "Use": "Trail/road"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#334155"
+        },
+        {
+          "name": "Lime",
+          "hex": "#84cc16"
+        }
+      ],
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    "images": [
+      "assets/products/p029-1.svg",
+      "assets/products/p029-2.svg"
+    ],
+    "tags": [
+      "sports",
+      "sports-outdoors",
+      "classic"
+    ],
+    "createdAt": "2025-06-01"
+  },
+  {
+    "id": "p030",
+    "sku": "NM-P030",
+    "slug": "coregrip-yoga-mat",
+    "name": "CoreGrip Yoga Mat",
+    "categoryId": "c_sports",
+    "priceUSD": 34.0,
+    "compareAtUSD": 43.04,
+    "currencyBase": "USD",
+    "badges": [
+      "Bestseller",
+      "Sale"
+    ],
+    "rating": 4.5,
+    "reviewCount": 14,
+    "stock": 75,
+    "trackInventory": true,
+    "description": "Non-slip mat with comfortable thickness.",
+    "highlights": [
+      "6mm thick",
+      "Non-slip surface",
+      "Easy-carry strap"
+    ],
+    "specs": {
+      "Thickness": "6mm",
+      "Length": "72 in",
+      "Material": "TPE"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#334155"
+        },
+        {
+          "name": "Sky",
+          "hex": "#38bdf8"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p030-1.svg",
+      "assets/products/p030-2.svg"
+    ],
+    "tags": [
+      "sports",
+      "sports-outdoors",
+      "classic"
+    ],
+    "createdAt": "2025-06-17"
+  },
+  {
+    "id": "p031",
+    "sku": "NM-P031",
+    "slug": "hydrolite-daypack",
+    "name": "HydroLite Daypack",
+    "categoryId": "c_sports",
+    "priceUSD": 44.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "New"
+    ],
+    "rating": 4.4,
+    "reviewCount": 81,
+    "stock": 31,
+    "trackInventory": true,
+    "description": "Lightweight pack with breathable straps.",
+    "highlights": [
+      "18L capacity",
+      "Bottle pockets",
+      "Rain cover"
+    ],
+    "specs": {
+      "Capacity": "18L",
+      "Weight": "420g",
+      "Water": "Resistant"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#334155"
+        },
+        {
+          "name": "Sky",
+          "hex": "#38bdf8"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p031-1.svg",
+      "assets/products/p031-2.svg"
+    ],
+    "tags": [
+      "sports",
+      "sports-outdoors",
+      "featured"
+    ],
+    "createdAt": "2025-10-21"
+  },
+  {
+    "id": "p032",
+    "sku": "NM-P032",
+    "slug": "steel-kettlebell",
+    "name": "Steel Kettlebell",
+    "categoryId": "c_sports",
+    "priceUSD": 46.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "New"
+    ],
+    "rating": 4.8,
+    "reviewCount": 228,
+    "stock": 25,
+    "trackInventory": true,
+    "description": "Powder-coated kettlebell for strength work.",
+    "highlights": [
+      "Flat base",
+      "Comfort handle",
+      "Durable coating"
+    ],
+    "specs": {
+      "Weight options": "8/12/16/20kg",
+      "Material": "Cast iron",
+      "Finish": "Powder coat"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#111827"
+        }
+      ],
+      "sizes": [
+        "8kg",
+        "12kg",
+        "16kg",
+        "20kg"
+      ]
+    },
+    "images": [
+      "assets/products/p032-1.svg",
+      "assets/products/p032-2.svg"
+    ],
+    "tags": [
+      "sports",
+      "sports-outdoors",
+      "featured"
+    ],
+    "createdAt": "2025-10-18"
+  },
+  {
+    "id": "p033",
+    "sku": "NM-P033",
+    "slug": "peak-trek-poles",
+    "name": "Peak Trek Poles",
+    "categoryId": "c_sports",
+    "priceUSD": 38.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "New"
+    ],
+    "rating": 4.0,
+    "reviewCount": 125,
+    "stock": 59,
+    "trackInventory": true,
+    "description": "Adjustable trekking poles with quick locks.",
+    "highlights": [
+      "Quick lock",
+      "Shock absorb",
+      "Tungsten tips"
+    ],
+    "specs": {
+      "Length": "105–135cm",
+      "Pair": "2",
+      "Weight": "~520g/pair"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#334155"
+        },
+        {
+          "name": "Sky",
+          "hex": "#38bdf8"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p033-1.svg",
+      "assets/products/p033-2.svg"
+    ],
+    "tags": [
+      "sports",
+      "sports-outdoors",
+      "featured"
+    ],
+    "createdAt": "2025-05-25"
+  },
+  {
+    "id": "p034",
+    "sku": "NM-P034",
+    "slug": "all-weather-bike-light-set",
+    "name": "All-Weather Bike Light Set",
+    "categoryId": "c_sports",
+    "priceUSD": 29.0,
+    "compareAtUSD": 34.54,
+    "currencyBase": "USD",
+    "badges": [
+      "Sale"
+    ],
+    "rating": 4.2,
+    "reviewCount": 153,
+    "stock": 21,
+    "trackInventory": true,
+    "description": "USB-rechargeable front + rear lights.",
+    "highlights": [
+      "Multiple modes",
+      "Quick mount",
+      "Weather resistant"
+    ],
+    "specs": {
+      "Lumens": "300 front",
+      "Battery": "USB rechargeable",
+      "Modes": "5"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#334155"
+        },
+        {
+          "name": "Sky",
+          "hex": "#38bdf8"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p034-1.svg",
+      "assets/products/p034-2.svg"
+    ],
+    "tags": [
+      "sports",
+      "sports-outdoors",
+      "classic"
+    ],
+    "createdAt": "2025-11-01"
+  },
+  {
+    "id": "p035",
+    "sku": "NM-P035",
+    "slug": "projump-rope",
+    "name": "ProJump Rope",
+    "categoryId": "c_sports",
+    "priceUSD": 17.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.6,
+    "reviewCount": 182,
+    "stock": 25,
+    "trackInventory": true,
+    "description": "Smooth spin rope for cardio and conditioning.",
+    "highlights": [
+      "Adjustable length",
+      "Ball bearings",
+      "Grip handles"
+    ],
+    "specs": {
+      "Cable": "Steel w/ coating",
+      "Handles": "Aluminum",
+      "Adjust": "Yes"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#334155"
+        },
+        {
+          "name": "Sky",
+          "hex": "#38bdf8"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p035-1.svg",
+      "assets/products/p035-2.svg"
+    ],
+    "tags": [
+      "sports",
+      "sports-outdoors",
+      "classic"
+    ],
+    "createdAt": "2025-04-19"
+  },
+  {
+    "id": "p036",
+    "sku": "NM-P036",
+    "slug": "metro-sling-bag",
+    "name": "Metro Sling Bag",
+    "categoryId": "c_accessories",
+    "priceUSD": 39.0,
+    "compareAtUSD": 51.91,
+    "currencyBase": "USD",
+    "badges": [
+      "Sale"
+    ],
+    "rating": 4.7,
+    "reviewCount": 57,
+    "stock": 8,
+    "trackInventory": true,
+    "description": "Minimal sling bag that keeps essentials close.",
+    "highlights": [
+      "Water-resistant",
+      "Hidden pocket",
+      "Adjustable strap"
+    ],
+    "specs": {
+      "Capacity": "3L",
+      "Material": "Nylon",
+      "Zippers": "YKK-style"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Tan",
+          "hex": "#c08457"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p036-1.svg",
+      "assets/products/p036-2.svg"
+    ],
+    "tags": [
+      "accessories",
+      "accessories",
+      "classic"
+    ],
+    "createdAt": "2025-06-06"
+  },
+  {
+    "id": "p037",
+    "sku": "NM-P037",
+    "slug": "polarized-sunglasses",
+    "name": "Polarized Sunglasses",
+    "categoryId": "c_accessories",
+    "priceUSD": 28.0,
+    "compareAtUSD": 36.52,
+    "currencyBase": "USD",
+    "badges": [
+      "Sale"
+    ],
+    "rating": 4.6,
+    "reviewCount": 109,
+    "stock": 65,
+    "trackInventory": true,
+    "description": "Everyday polarized shades with UV400 protection.",
+    "highlights": [
+      "UV400",
+      "Polarized lenses",
+      "Hard case"
+    ],
+    "specs": {
+      "Lens": "Polarized",
+      "Frame": "TR90",
+      "UV": "UV400"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Tan",
+          "hex": "#c08457"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p037-1.svg",
+      "assets/products/p037-2.svg",
+      "assets/products/p037-3.svg"
+    ],
+    "tags": [
+      "accessories",
+      "accessories",
+      "classic"
+    ],
+    "createdAt": "2025-07-09"
+  },
+  {
+    "id": "p038",
+    "sku": "NM-P038",
+    "slug": "leather-card-wallet",
+    "name": "Leather Card Wallet",
+    "categoryId": "c_accessories",
+    "priceUSD": 26.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.0,
+    "reviewCount": 96,
+    "stock": 13,
+    "trackInventory": true,
+    "description": "Slim wallet for cards and folded bills.",
+    "highlights": [
+      "Genuine leather",
+      "RFID shield",
+      "4–6 cards"
+    ],
+    "specs": {
+      "Material": "Leather",
+      "Capacity": "4–6 cards",
+      "RFID": "Yes"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Tan",
+          "hex": "#c08457"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p038-1.svg",
+      "assets/products/p038-2.svg"
+    ],
+    "tags": [
+      "accessories",
+      "accessories",
+      "classic"
+    ],
+    "createdAt": "2025-05-23"
+  },
+  {
+    "id": "p039",
+    "sku": "NM-P039",
+    "slug": "travel-organizer",
+    "name": "Travel Organizer",
+    "categoryId": "c_accessories",
+    "priceUSD": 21.0,
+    "compareAtUSD": 28.15,
+    "currencyBase": "USD",
+    "badges": [
+      "Bestseller",
+      "Sale"
+    ],
+    "rating": 4.4,
+    "reviewCount": 19,
+    "stock": 12,
+    "trackInventory": true,
+    "description": "Zip organizer for cables, chargers, and small tech.",
+    "highlights": [
+      "Elastic loops",
+      "Mesh pockets",
+      "Compact"
+    ],
+    "specs": {
+      "Size": "9x5 in",
+      "Material": "Polyester",
+      "Closure": "Zipper"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Tan",
+          "hex": "#c08457"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p039-1.svg",
+      "assets/products/p039-2.svg"
+    ],
+    "tags": [
+      "accessories",
+      "accessories",
+      "classic"
+    ],
+    "createdAt": "2025-06-06"
+  },
+  {
+    "id": "p040",
+    "sku": "NM-P040",
+    "slug": "minimal-watch-strap",
+    "name": "Minimal Watch Strap",
+    "categoryId": "c_accessories",
+    "priceUSD": 14.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.1,
+    "reviewCount": 167,
+    "stock": 19,
+    "trackInventory": true,
+    "description": "Soft silicone strap compatible with most watches.",
+    "highlights": [
+      "Sweat resistant",
+      "Quick release pins",
+      "Two sizes"
+    ],
+    "specs": {
+      "Width": "20mm/22mm",
+      "Material": "Silicone",
+      "Release": "Quick"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Sand",
+          "hex": "#e7e5e4"
+        },
+        {
+          "name": "Mint",
+          "hex": "#5eead4"
+        }
+      ],
+      "sizes": [
+        "20mm",
+        "22mm"
+      ]
+    },
+    "images": [
+      "assets/products/p040-1.svg",
+      "assets/products/p040-2.svg",
+      "assets/products/p040-3.svg"
+    ],
+    "tags": [
+      "accessories",
+      "accessories",
+      "classic"
+    ],
+    "createdAt": "2025-05-02"
+  },
+  {
+    "id": "p041",
+    "sku": "NM-P041",
+    "slug": "wool-beanie",
+    "name": "Wool Beanie",
+    "categoryId": "c_accessories",
+    "priceUSD": 18.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "New"
+    ],
+    "rating": 4.7,
+    "reviewCount": 187,
+    "stock": 30,
+    "trackInventory": true,
+    "description": "Warm rib-knit beanie for cold days.",
+    "highlights": [
+      "Rib knit",
+      "Soft feel",
+      "One size"
+    ],
+    "specs": {
+      "Material": "Wool blend",
+      "Fit": "One size",
+      "Care": "Hand wash"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Tan",
+          "hex": "#c08457"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p041-1.svg",
+      "assets/products/p041-2.svg"
+    ],
+    "tags": [
+      "accessories",
+      "accessories",
+      "featured"
+    ],
+    "createdAt": "2025-07-08"
+  },
+  {
+    "id": "p042",
+    "sku": "NM-P042",
+    "slug": "cable-knit-scarf",
+    "name": "Cable Knit Scarf",
+    "categoryId": "c_accessories",
+    "priceUSD": 24.0,
+    "compareAtUSD": 28.85,
+    "currencyBase": "USD",
+    "badges": [
+      "Sale"
+    ],
+    "rating": 4.7,
+    "reviewCount": 196,
+    "stock": 69,
+    "trackInventory": true,
+    "description": "Chunky scarf with a classic knit texture.",
+    "highlights": [
+      "Soft knit",
+      "Generous length",
+      "Winter staple"
+    ],
+    "specs": {
+      "Length": "70 in",
+      "Material": "Acrylic blend",
+      "Care": "Machine wash"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#0f172a"
+        },
+        {
+          "name": "Tan",
+          "hex": "#c08457"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p042-1.svg",
+      "assets/products/p042-2.svg",
+      "assets/products/p042-3.svg"
+    ],
+    "tags": [
+      "accessories",
+      "accessories",
+      "classic"
+    ],
+    "createdAt": "2025-07-07"
+  },
+  {
+    "id": "p043",
+    "sku": "NM-P043",
+    "slug": "playbuild-blocks-set",
+    "name": "PlayBuild Blocks Set",
+    "categoryId": "c_kids",
+    "priceUSD": 29.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.8,
+    "reviewCount": 185,
+    "stock": 27,
+    "trackInventory": true,
+    "description": "Colorful building blocks for creative play.",
+    "highlights": [
+      "Non-toxic",
+      "Easy-grip",
+      "Storage bag"
+    ],
+    "specs": {
+      "Pieces": "120",
+      "Age": "3+",
+      "Material": "ABS"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Rainbow",
+          "hex": "#a855f7"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p043-1.svg",
+      "assets/products/p043-2.svg"
+    ],
+    "tags": [
+      "kids",
+      "kids",
+      "classic"
+    ],
+    "createdAt": "2025-11-01"
+  },
+  {
+    "id": "p044",
+    "sku": "NM-P044",
+    "slug": "storytime-book-bundle",
+    "name": "StoryTime Book Bundle",
+    "categoryId": "c_kids",
+    "priceUSD": 22.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.3,
+    "reviewCount": 160,
+    "stock": 46,
+    "trackInventory": true,
+    "description": "Five illustrated books for bedtime reading.",
+    "highlights": [
+      "Hardcover",
+      "Full color",
+      "Keepsake set"
+    ],
+    "specs": {
+      "Count": "5",
+      "Age": "4–8",
+      "Pages": "~32 each"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Rainbow",
+          "hex": "#a855f7"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p044-1.svg",
+      "assets/products/p044-2.svg"
+    ],
+    "tags": [
+      "kids",
+      "kids",
+      "classic"
+    ],
+    "createdAt": "2025-04-23"
+  },
+  {
+    "id": "p045",
+    "sku": "NM-P045",
+    "slug": "mini-explorer-backpack",
+    "name": "Mini Explorer Backpack",
+    "categoryId": "c_kids",
+    "priceUSD": 27.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.7,
+    "reviewCount": 55,
+    "stock": 41,
+    "trackInventory": true,
+    "description": "Kid-sized backpack with name tag pocket.",
+    "highlights": [
+      "Padded straps",
+      "Water bottle pocket",
+      "Easy zip"
+    ],
+    "specs": {
+      "Capacity": "10L",
+      "Age": "3–7",
+      "Material": "Polyester"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Rainbow",
+          "hex": "#a855f7"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p045-1.svg",
+      "assets/products/p045-2.svg"
+    ],
+    "tags": [
+      "kids",
+      "kids",
+      "classic"
+    ],
+    "createdAt": "2025-10-28"
+  },
+  {
+    "id": "p046",
+    "sku": "NM-P046",
+    "slug": "splashsafe-rain-boots",
+    "name": "SplashSafe Rain Boots",
+    "categoryId": "c_kids",
+    "priceUSD": 33.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [],
+    "rating": 4.7,
+    "reviewCount": 49,
+    "stock": 8,
+    "trackInventory": true,
+    "description": "Rain boots with grippy soles and comfy lining.",
+    "highlights": [
+      "Non-slip",
+      "Easy pull handles",
+      "Waterproof"
+    ],
+    "specs": {
+      "Material": "Rubber",
+      "Lining": "Soft textile",
+      "Use": "Rain"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Yellow",
+          "hex": "#facc15"
+        },
+        {
+          "name": "Blue",
+          "hex": "#60a5fa"
+        }
+      ],
+      "sizes": [
+        "10C",
+        "11C",
+        "12C",
+        "13C",
+        "1Y",
+        "2Y"
+      ]
+    },
+    "images": [
+      "assets/products/p046-1.svg",
+      "assets/products/p046-2.svg"
+    ],
+    "tags": [
+      "kids",
+      "kids",
+      "classic"
+    ],
+    "createdAt": "2025-07-16"
+  },
+  {
+    "id": "p047",
+    "sku": "NM-P047",
+    "slug": "glow-night-light",
+    "name": "Glow Night Light",
+    "categoryId": "c_kids",
+    "priceUSD": 18.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "New"
+    ],
+    "rating": 4.4,
+    "reviewCount": 195,
+    "stock": 68,
+    "trackInventory": true,
+    "description": "Gentle night light with auto-off timer.",
+    "highlights": [
+      "Warm glow",
+      "Timer",
+      "Cool to touch"
+    ],
+    "specs": {
+      "Power": "USB",
+      "Timer": "30/60 min",
+      "Brightness": "3 levels"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Rainbow",
+          "hex": "#a855f7"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p047-1.svg",
+      "assets/products/p047-2.svg"
+    ],
+    "tags": [
+      "kids",
+      "kids",
+      "featured"
+    ],
+    "createdAt": "2025-10-29"
+  },
+  {
+    "id": "p048",
+    "sku": "NM-P048",
+    "slug": "creative-craft-kit",
+    "name": "Creative Craft Kit",
+    "categoryId": "c_kids",
+    "priceUSD": 24.0,
+    "compareAtUSD": null,
+    "currencyBase": "USD",
+    "badges": [
+      "Bestseller"
+    ],
+    "rating": 4.0,
+    "reviewCount": 190,
+    "stock": 11,
+    "trackInventory": true,
+    "description": "All-in-one kit for stickers, beads, and crafts.",
+    "highlights": [
+      "Mess-minimized",
+      "Reusable box",
+      "Guided ideas"
+    ],
+    "specs": {
+      "Age": "5+",
+      "Includes": "400+ items",
+      "Box": "Reusable"
+    },
+    "variants": {
+      "colors": [
+        {
+          "name": "Rainbow",
+          "hex": "#a855f7"
+        }
+      ],
+      "sizes": []
+    },
+    "images": [
+      "assets/products/p048-1.svg",
+      "assets/products/p048-2.svg"
+    ],
+    "tags": [
+      "kids",
+      "kids",
+      "classic"
+    ],
+    "createdAt": "2025-07-07"
+  }
+]

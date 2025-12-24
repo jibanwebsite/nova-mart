@@ -1,0 +1,50 @@
+[
+  {
+    "code": "WELCOME10",
+    "type": "percent",
+    "amount": 10,
+    "minSubtotalUSD": 25,
+    "expires": "2026-12-31",
+    "description": "10% off your first order (min $25)."
+  },
+  {
+    "code": "SAVE15",
+    "type": "percent",
+    "amount": 15,
+    "minSubtotalUSD": 100,
+    "expires": "2026-06-30",
+    "description": "15% off orders $100+."
+  },
+  {
+    "code": "TAKE5",
+    "type": "fixed",
+    "amountUSD": 5,
+    "minSubtotalUSD": 35,
+    "expires": "2026-03-31",
+    "description": "$5 off orders $35+."
+  },
+  {
+    "code": "FREESHIP",
+    "type": "fixed",
+    "amountUSD": 5.99,
+    "minSubtotalUSD": 40,
+    "expires": "2026-12-31",
+    "description": "Covers standard shipping up to $5.99 (min $40)."
+  },
+  {
+    "code": "VIP20",
+    "type": "percent",
+    "amount": 20,
+    "minSubtotalUSD": 160,
+    "expires": "2026-12-31",
+    "description": "20% off orders $160+."
+  },
+  {
+    "code": "EXPIRED50",
+    "type": "percent",
+    "amount": 50,
+    "minSubtotalUSD": 50,
+    "expires": "2024-01-01",
+    "description": "Expired example coupon (should fail)."
+  }
+]

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" class="h-full">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Your saved products.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Wishlist — NovaMart">
+<meta property="og:description" content="Your saved products.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/placeholder-product.svg">
+<meta property="og:url" content="index.html">
+<link rel="icon" href="../assets/logo.svg">
+<title>Wishlist — NovaMart</title>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          brand: {
+            50: '#eff6ff',
+            100: '#dbeafe',
+            200: '#bfdbfe',
+            300: '#93c5fd',
+            400: '#60a5fa',
+            500: '#3b82f6',
+            600: '#2563eb',
+            700: '#1d4ed8',
+            800: '#1e40af',
+            900: '#1e3a8a',
+            950: '#172554'
+          }
+        }
+      }
+    }
+  }
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  /* Minimal utilities missing from CDN core in some environments */
+  .line-clamp-1{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1}
+  .line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+  @media (prefers-reduced-motion: reduce){html:focus-within{scroll-behavior:auto}*,*::before,*::after{animation-duration:0.001ms!important;animation-iteration-count:1!important;transition-duration:0.001ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+  <div id="app-header"></div>
+
+  <main id="main" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <div id="breadcrumbs" class="mb-4"></div>
+<div id="wishlist-root"></div>
+  </main>
+
+  <div id="app-footer"></div>
+  <div id="app-overlays"></div>
+
+  <noscript>
+    <div class="max-w-2xl mx-auto my-10 p-6 rounded-2xl bg-rose-50 text-rose-900 border border-rose-200">
+      This demo requires JavaScript to run.
+    </div>
+  </noscript>
+
+  <script src="../js/utils.js" defer></script>
+<script src="../js/storage.js" defer></script>
+<script src="../js/state.js" defer></script>
+<script src="../js/data-embedded.js" defer></script>
+<script src="../js/api.js" defer></script>
+<script src="../js/i18n.js" defer></script>
+<script src="../js/currency.js" defer></script>
+<script src="../js/ui.js" defer></script>
+<script src="../js/router.js" defer></script>
+<script src="../js/components.js" defer></script>
+<script src="../js/app.js" defer></script>
+<script src="../js/pages/wishlist.js" defer></script>
+</body>
+</html>

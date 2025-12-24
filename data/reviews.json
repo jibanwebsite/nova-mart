@@ -1,0 +1,1595 @@
+[
+  {
+    "id": "r0001",
+    "productId": "p001",
+    "userName": "Sage",
+    "rating": 5,
+    "title": "Surprisingly premium",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-03-18"
+  },
+  {
+    "id": "r0002",
+    "productId": "p001",
+    "userName": "Skyler",
+    "rating": 4,
+    "title": "Better than expected",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-04-24"
+  },
+  {
+    "id": "r0003",
+    "productId": "p001",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Surprisingly premium",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-02-06"
+  },
+  {
+    "id": "r0004",
+    "productId": "p001",
+    "userName": "Jamie",
+    "rating": 5,
+    "title": "Exactly what I needed",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-11-14"
+  },
+  {
+    "id": "r0005",
+    "productId": "p002",
+    "userName": "Parker",
+    "rating": 4,
+    "title": "Would buy again",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-10-07"
+  },
+  {
+    "id": "r0006",
+    "productId": "p002",
+    "userName": "Jamie",
+    "rating": 4,
+    "title": "Great for daily use",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-10-06"
+  },
+  {
+    "id": "r0007",
+    "productId": "p002",
+    "userName": "Robin",
+    "rating": 4,
+    "title": "Comfortable and well made",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-04-29"
+  },
+  {
+    "id": "r0008",
+    "productId": "p002",
+    "userName": "Robin",
+    "rating": 4,
+    "title": "Solid value",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-05-22"
+  },
+  {
+    "id": "r0009",
+    "productId": "p003",
+    "userName": "Avery",
+    "rating": 5,
+    "title": "Works as advertised",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-04-23"
+  },
+  {
+    "id": "r0010",
+    "productId": "p003",
+    "userName": "Avery",
+    "rating": 4,
+    "title": "Comfortable and well made",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2024-12-03"
+  },
+  {
+    "id": "r0011",
+    "productId": "p003",
+    "userName": "Robin",
+    "rating": 4,
+    "title": "Surprisingly premium",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2024-12-12"
+  },
+  {
+    "id": "r0012",
+    "productId": "p003",
+    "userName": "Parker",
+    "rating": 5,
+    "title": "Works as advertised",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-04-18"
+  },
+  {
+    "id": "r0013",
+    "productId": "p003",
+    "userName": "Avery",
+    "rating": 5,
+    "title": "Great for daily use",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-01-15"
+  },
+  {
+    "id": "r0014",
+    "productId": "p004",
+    "userName": "Casey",
+    "rating": 4,
+    "title": "Nice upgrade",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-02-08"
+  },
+  {
+    "id": "r0015",
+    "productId": "p004",
+    "userName": "Rowan",
+    "rating": 3,
+    "title": "Works as advertised",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-12-10"
+  },
+  {
+    "id": "r0016",
+    "productId": "p004",
+    "userName": "Taylor",
+    "rating": 4,
+    "title": "My new favorite",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-10-15"
+  },
+  {
+    "id": "r0017",
+    "productId": "p004",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Great for daily use",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-09-06"
+  },
+  {
+    "id": "r0018",
+    "productId": "p004",
+    "userName": "Skyler",
+    "rating": 4,
+    "title": "Comfortable and well made",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2024-11-29"
+  },
+  {
+    "id": "r0019",
+    "productId": "p005",
+    "userName": "Robin",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-04-27"
+  },
+  {
+    "id": "r0020",
+    "productId": "p005",
+    "userName": "Avery",
+    "rating": 5,
+    "title": "Surprisingly premium",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-06-27"
+  },
+  {
+    "id": "r0021",
+    "productId": "p005",
+    "userName": "Jordan",
+    "rating": 5,
+    "title": "Solid value",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-09-12"
+  },
+  {
+    "id": "r0022",
+    "productId": "p005",
+    "userName": "Avery",
+    "rating": 5,
+    "title": "Works as advertised",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-08-23"
+  },
+  {
+    "id": "r0023",
+    "productId": "p005",
+    "userName": "Rowan",
+    "rating": 5,
+    "title": "Good but not perfect",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2024-12-30"
+  },
+  {
+    "id": "r0024",
+    "productId": "p006",
+    "userName": "Harper",
+    "rating": 5,
+    "title": "Better than expected",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-02-16"
+  },
+  {
+    "id": "r0025",
+    "productId": "p006",
+    "userName": "Casey",
+    "rating": 5,
+    "title": "Exactly what I needed",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-03-02"
+  },
+  {
+    "id": "r0026",
+    "productId": "p006",
+    "userName": "Avery",
+    "rating": 5,
+    "title": "Exactly what I needed",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-01-11"
+  },
+  {
+    "id": "r0027",
+    "productId": "p006",
+    "userName": "Morgan",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-01-04"
+  },
+  {
+    "id": "r0028",
+    "productId": "p007",
+    "userName": "Sam",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-02-19"
+  },
+  {
+    "id": "r0029",
+    "productId": "p007",
+    "userName": "Rowan",
+    "rating": 5,
+    "title": "Solid value",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-03-26"
+  },
+  {
+    "id": "r0030",
+    "productId": "p007",
+    "userName": "Robin",
+    "rating": 4,
+    "title": "My new favorite",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-11-18"
+  },
+  {
+    "id": "r0031",
+    "productId": "p008",
+    "userName": "Elliot",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-06-21"
+  },
+  {
+    "id": "r0032",
+    "productId": "p008",
+    "userName": "Skyler",
+    "rating": 5,
+    "title": "Better than expected",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "id": "r0033",
+    "productId": "p008",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Works as advertised",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2024-11-22"
+  },
+  {
+    "id": "r0034",
+    "productId": "p008",
+    "userName": "Elliot",
+    "rating": 3,
+    "title": "Nice upgrade",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2024-12-14"
+  },
+  {
+    "id": "r0035",
+    "productId": "p009",
+    "userName": "Taylor",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-08-21"
+  },
+  {
+    "id": "r0036",
+    "productId": "p009",
+    "userName": "Skyler",
+    "rating": 4,
+    "title": "Works as advertised",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-01-15"
+  },
+  {
+    "id": "r0037",
+    "productId": "p009",
+    "userName": "Drew",
+    "rating": 4,
+    "title": "Better than expected",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-09-06"
+  },
+  {
+    "id": "r0038",
+    "productId": "p009",
+    "userName": "Harper",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-08-02"
+  },
+  {
+    "id": "r0039",
+    "productId": "p010",
+    "userName": "Morgan",
+    "rating": 4,
+    "title": "Would buy again",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2024-12-20"
+  },
+  {
+    "id": "r0040",
+    "productId": "p010",
+    "userName": "Robin",
+    "rating": 4,
+    "title": "Nice upgrade",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2024-11-30"
+  },
+  {
+    "id": "r0041",
+    "productId": "p010",
+    "userName": "Elliot",
+    "rating": 4,
+    "title": "Nice upgrade",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-11-06"
+  },
+  {
+    "id": "r0042",
+    "productId": "p010",
+    "userName": "Cameron",
+    "rating": 5,
+    "title": "Good but not perfect",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-01-03"
+  },
+  {
+    "id": "r0043",
+    "productId": "p011",
+    "userName": "Elliot",
+    "rating": 4,
+    "title": "Surprisingly premium",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-06-30"
+  },
+  {
+    "id": "r0044",
+    "productId": "p011",
+    "userName": "Robin",
+    "rating": 5,
+    "title": "Surprisingly premium",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-06-26"
+  },
+  {
+    "id": "r0045",
+    "productId": "p011",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Good but not perfect",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2024-12-19"
+  },
+  {
+    "id": "r0046",
+    "productId": "p012",
+    "userName": "Drew",
+    "rating": 4,
+    "title": "Would buy again",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-03-24"
+  },
+  {
+    "id": "r0047",
+    "productId": "p012",
+    "userName": "Morgan",
+    "rating": 5,
+    "title": "Good but not perfect",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-04-20"
+  },
+  {
+    "id": "r0048",
+    "productId": "p012",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Works as advertised",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-02-21"
+  },
+  {
+    "id": "r0049",
+    "productId": "p013",
+    "userName": "Cameron",
+    "rating": 5,
+    "title": "Good but not perfect",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-09-23"
+  },
+  {
+    "id": "r0050",
+    "productId": "p013",
+    "userName": "Cameron",
+    "rating": 4,
+    "title": "Solid value",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-03-25"
+  },
+  {
+    "id": "r0051",
+    "productId": "p013",
+    "userName": "Jordan",
+    "rating": 4,
+    "title": "Surprisingly premium",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2024-12-31"
+  },
+  {
+    "id": "r0052",
+    "productId": "p013",
+    "userName": "Riley",
+    "rating": 4,
+    "title": "My new favorite",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-11-01"
+  },
+  {
+    "id": "r0053",
+    "productId": "p014",
+    "userName": "Skyler",
+    "rating": 4,
+    "title": "Comfortable and well made",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-11-27"
+  },
+  {
+    "id": "r0054",
+    "productId": "p014",
+    "userName": "Alex",
+    "rating": 5,
+    "title": "Nice upgrade",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-11-20"
+  },
+  {
+    "id": "r0055",
+    "productId": "p015",
+    "userName": "Jordan",
+    "rating": 3,
+    "title": "Better than expected",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2024-11-03"
+  },
+  {
+    "id": "r0056",
+    "productId": "p015",
+    "userName": "Rowan",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-08-18"
+  },
+  {
+    "id": "r0057",
+    "productId": "p015",
+    "userName": "Sage",
+    "rating": 4,
+    "title": "Works as advertised",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-08-30"
+  },
+  {
+    "id": "r0058",
+    "productId": "p015",
+    "userName": "Reese",
+    "rating": 4,
+    "title": "Great for daily use",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-05-11"
+  },
+  {
+    "id": "r0059",
+    "productId": "p015",
+    "userName": "Robin",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-02-09"
+  },
+  {
+    "id": "r0060",
+    "productId": "p016",
+    "userName": "Sage",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-02-06"
+  },
+  {
+    "id": "r0061",
+    "productId": "p016",
+    "userName": "Casey",
+    "rating": 5,
+    "title": "Good but not perfect",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-03-16"
+  },
+  {
+    "id": "r0062",
+    "productId": "p017",
+    "userName": "Casey",
+    "rating": 5,
+    "title": "Solid value",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-05-07"
+  },
+  {
+    "id": "r0063",
+    "productId": "p017",
+    "userName": "Jordan",
+    "rating": 4,
+    "title": "Good but not perfect",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2024-12-27"
+  },
+  {
+    "id": "r0064",
+    "productId": "p018",
+    "userName": "Skyler",
+    "rating": 3,
+    "title": "Would buy again",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-08-26"
+  },
+  {
+    "id": "r0065",
+    "productId": "p018",
+    "userName": "Rowan",
+    "rating": 5,
+    "title": "My new favorite",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-05-20"
+  },
+  {
+    "id": "r0066",
+    "productId": "p018",
+    "userName": "Sam",
+    "rating": 3,
+    "title": "Surprisingly premium",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-01-26"
+  },
+  {
+    "id": "r0067",
+    "productId": "p018",
+    "userName": "Riley",
+    "rating": 4,
+    "title": "Would buy again",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-09-30"
+  },
+  {
+    "id": "r0068",
+    "productId": "p019",
+    "userName": "Sage",
+    "rating": 4,
+    "title": "Works as advertised",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-05-13"
+  },
+  {
+    "id": "r0069",
+    "productId": "p019",
+    "userName": "Quinn",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-03-22"
+  },
+  {
+    "id": "r0070",
+    "productId": "p019",
+    "userName": "Elliot",
+    "rating": 4,
+    "title": "Nice upgrade",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-02-20"
+  },
+  {
+    "id": "r0071",
+    "productId": "p019",
+    "userName": "Drew",
+    "rating": 4,
+    "title": "Works as advertised",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-12-10"
+  },
+  {
+    "id": "r0072",
+    "productId": "p020",
+    "userName": "Jamie",
+    "rating": 5,
+    "title": "My new favorite",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-02-26"
+  },
+  {
+    "id": "r0073",
+    "productId": "p020",
+    "userName": "Alex",
+    "rating": 5,
+    "title": "Works as advertised",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2024-11-28"
+  },
+  {
+    "id": "r0074",
+    "productId": "p021",
+    "userName": "Elliot",
+    "rating": 3,
+    "title": "Surprisingly premium",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-05-11"
+  },
+  {
+    "id": "r0075",
+    "productId": "p021",
+    "userName": "Rowan",
+    "rating": 4,
+    "title": "Great for daily use",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2024-11-02"
+  },
+  {
+    "id": "r0076",
+    "productId": "p021",
+    "userName": "Elliot",
+    "rating": 4,
+    "title": "Would buy again",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-06-28"
+  },
+  {
+    "id": "r0077",
+    "productId": "p022",
+    "userName": "Casey",
+    "rating": 4,
+    "title": "Comfortable and well made",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-01-02"
+  },
+  {
+    "id": "r0078",
+    "productId": "p022",
+    "userName": "Elliot",
+    "rating": 5,
+    "title": "Exactly what I needed",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-06-01"
+  },
+  {
+    "id": "r0079",
+    "productId": "p022",
+    "userName": "Skyler",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-08-16"
+  },
+  {
+    "id": "r0080",
+    "productId": "p022",
+    "userName": "Drew",
+    "rating": 4,
+    "title": "Would buy again",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-04-04"
+  },
+  {
+    "id": "r0081",
+    "productId": "p022",
+    "userName": "Parker",
+    "rating": 5,
+    "title": "Nice upgrade",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-11-26"
+  },
+  {
+    "id": "r0082",
+    "productId": "p023",
+    "userName": "Reese",
+    "rating": 4,
+    "title": "Comfortable and well made",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2024-12-01"
+  },
+  {
+    "id": "r0083",
+    "productId": "p023",
+    "userName": "Jordan",
+    "rating": 4,
+    "title": "Good but not perfect",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-03-17"
+  },
+  {
+    "id": "r0084",
+    "productId": "p023",
+    "userName": "Riley",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2024-12-31"
+  },
+  {
+    "id": "r0085",
+    "productId": "p024",
+    "userName": "Sage",
+    "rating": 5,
+    "title": "Good but not perfect",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-10-03"
+  },
+  {
+    "id": "r0086",
+    "productId": "p024",
+    "userName": "Cameron",
+    "rating": 5,
+    "title": "Surprisingly premium",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-03-16"
+  },
+  {
+    "id": "r0087",
+    "productId": "p024",
+    "userName": "Sam",
+    "rating": 5,
+    "title": "Nice upgrade",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-01-26"
+  },
+  {
+    "id": "r0088",
+    "productId": "p024",
+    "userName": "Riley",
+    "rating": 5,
+    "title": "Nice upgrade",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-07-27"
+  },
+  {
+    "id": "r0089",
+    "productId": "p024",
+    "userName": "Elliot",
+    "rating": 4,
+    "title": "Nice upgrade",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-05-04"
+  },
+  {
+    "id": "r0090",
+    "productId": "p025",
+    "userName": "Quinn",
+    "rating": 4,
+    "title": "Good but not perfect",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-04-07"
+  },
+  {
+    "id": "r0091",
+    "productId": "p025",
+    "userName": "Taylor",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-07-02"
+  },
+  {
+    "id": "r0092",
+    "productId": "p025",
+    "userName": "Reese",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-08-01"
+  },
+  {
+    "id": "r0093",
+    "productId": "p026",
+    "userName": "Elliot",
+    "rating": 4,
+    "title": "Better than expected",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-03-23"
+  },
+  {
+    "id": "r0094",
+    "productId": "p026",
+    "userName": "Elliot",
+    "rating": 3,
+    "title": "Comfortable and well made",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-03-16"
+  },
+  {
+    "id": "r0095",
+    "productId": "p026",
+    "userName": "Drew",
+    "rating": 4,
+    "title": "Good but not perfect",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-08-23"
+  },
+  {
+    "id": "r0096",
+    "productId": "p026",
+    "userName": "Rowan",
+    "rating": 3,
+    "title": "Great for daily use",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2024-11-21"
+  },
+  {
+    "id": "r0097",
+    "productId": "p027",
+    "userName": "Quinn",
+    "rating": 5,
+    "title": "Great for daily use",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2024-11-13"
+  },
+  {
+    "id": "r0098",
+    "productId": "p027",
+    "userName": "Riley",
+    "rating": 5,
+    "title": "Nice upgrade",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-10-20"
+  },
+  {
+    "id": "r0099",
+    "productId": "p027",
+    "userName": "Sam",
+    "rating": 4,
+    "title": "Nice upgrade",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-03-29"
+  },
+  {
+    "id": "r0100",
+    "productId": "p027",
+    "userName": "Skyler",
+    "rating": 4,
+    "title": "Solid value",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-10-11"
+  },
+  {
+    "id": "r0101",
+    "productId": "p027",
+    "userName": "Riley",
+    "rating": 4,
+    "title": "Would buy again",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2024-11-18"
+  },
+  {
+    "id": "r0102",
+    "productId": "p028",
+    "userName": "Drew",
+    "rating": 4,
+    "title": "Works as advertised",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-06-03"
+  },
+  {
+    "id": "r0103",
+    "productId": "p028",
+    "userName": "Parker",
+    "rating": 3,
+    "title": "Great for daily use",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-02-06"
+  },
+  {
+    "id": "r0104",
+    "productId": "p028",
+    "userName": "Elliot",
+    "rating": 3,
+    "title": "Surprisingly premium",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-02-10"
+  },
+  {
+    "id": "r0105",
+    "productId": "p028",
+    "userName": "Cameron",
+    "rating": 5,
+    "title": "Good but not perfect",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-11-07"
+  },
+  {
+    "id": "r0106",
+    "productId": "p029",
+    "userName": "Sam",
+    "rating": 5,
+    "title": "My new favorite",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-11-02"
+  },
+  {
+    "id": "r0107",
+    "productId": "p029",
+    "userName": "Avery",
+    "rating": 4,
+    "title": "Solid value",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2024-11-11"
+  },
+  {
+    "id": "r0108",
+    "productId": "p029",
+    "userName": "Jordan",
+    "rating": 5,
+    "title": "Exactly what I needed",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-06-15"
+  },
+  {
+    "id": "r0109",
+    "productId": "p029",
+    "userName": "Robin",
+    "rating": 4,
+    "title": "Works as advertised",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2024-11-13"
+  },
+  {
+    "id": "r0110",
+    "productId": "p029",
+    "userName": "Casey",
+    "rating": 5,
+    "title": "Better than expected",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-11-13"
+  },
+  {
+    "id": "r0111",
+    "productId": "p030",
+    "userName": "Rowan",
+    "rating": 4,
+    "title": "Better than expected",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-05-01"
+  },
+  {
+    "id": "r0112",
+    "productId": "p030",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Nice upgrade",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-01-16"
+  },
+  {
+    "id": "r0113",
+    "productId": "p030",
+    "userName": "Cameron",
+    "rating": 5,
+    "title": "My new favorite",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-10-04"
+  },
+  {
+    "id": "r0114",
+    "productId": "p030",
+    "userName": "Taylor",
+    "rating": 5,
+    "title": "Nice upgrade",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-02-26"
+  },
+  {
+    "id": "r0115",
+    "productId": "p030",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Nice upgrade",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-09-13"
+  },
+  {
+    "id": "r0116",
+    "productId": "p031",
+    "userName": "Elliot",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-06-11"
+  },
+  {
+    "id": "r0117",
+    "productId": "p031",
+    "userName": "Cameron",
+    "rating": 4,
+    "title": "Solid value",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-06-04"
+  },
+  {
+    "id": "r0118",
+    "productId": "p031",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Solid value",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-01-06"
+  },
+  {
+    "id": "r0119",
+    "productId": "p031",
+    "userName": "Sage",
+    "rating": 5,
+    "title": "Nice upgrade",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2024-11-21"
+  },
+  {
+    "id": "r0120",
+    "productId": "p031",
+    "userName": "Jamie",
+    "rating": 3,
+    "title": "Works as advertised",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-09-02"
+  },
+  {
+    "id": "r0121",
+    "productId": "p032",
+    "userName": "Riley",
+    "rating": 4,
+    "title": "My new favorite",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-02-05"
+  },
+  {
+    "id": "r0122",
+    "productId": "p032",
+    "userName": "Jordan",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-12-06"
+  },
+  {
+    "id": "r0123",
+    "productId": "p032",
+    "userName": "Taylor",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2024-12-06"
+  },
+  {
+    "id": "r0124",
+    "productId": "p033",
+    "userName": "Casey",
+    "rating": 4,
+    "title": "Good but not perfect",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2024-11-16"
+  },
+  {
+    "id": "r0125",
+    "productId": "p033",
+    "userName": "Reese",
+    "rating": 3,
+    "title": "Surprisingly premium",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-09-30"
+  },
+  {
+    "id": "r0126",
+    "productId": "p033",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Nice upgrade",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2024-12-06"
+  },
+  {
+    "id": "r0127",
+    "productId": "p033",
+    "userName": "Skyler",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2024-12-02"
+  },
+  {
+    "id": "r0128",
+    "productId": "p033",
+    "userName": "Jamie",
+    "rating": 3,
+    "title": "My new favorite",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-01-12"
+  },
+  {
+    "id": "r0129",
+    "productId": "p034",
+    "userName": "Harper",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-12-16"
+  },
+  {
+    "id": "r0130",
+    "productId": "p034",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Surprisingly premium",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-05-05"
+  },
+  {
+    "id": "r0131",
+    "productId": "p034",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Works as advertised",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-01-31"
+  },
+  {
+    "id": "r0132",
+    "productId": "p034",
+    "userName": "Harper",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-08-26"
+  },
+  {
+    "id": "r0133",
+    "productId": "p034",
+    "userName": "Parker",
+    "rating": 4,
+    "title": "Comfortable and well made",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-09-01"
+  },
+  {
+    "id": "r0134",
+    "productId": "p035",
+    "userName": "Skyler",
+    "rating": 5,
+    "title": "Exactly what I needed",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-05-28"
+  },
+  {
+    "id": "r0135",
+    "productId": "p035",
+    "userName": "Jordan",
+    "rating": 5,
+    "title": "Exactly what I needed",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-10-25"
+  },
+  {
+    "id": "r0136",
+    "productId": "p036",
+    "userName": "Jamie",
+    "rating": 5,
+    "title": "Surprisingly premium",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-06-08"
+  },
+  {
+    "id": "r0137",
+    "productId": "p036",
+    "userName": "Parker",
+    "rating": 4,
+    "title": "Great for daily use",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2024-12-08"
+  },
+  {
+    "id": "r0138",
+    "productId": "p037",
+    "userName": "Robin",
+    "rating": 5,
+    "title": "My new favorite",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-04-17"
+  },
+  {
+    "id": "r0139",
+    "productId": "p037",
+    "userName": "Alex",
+    "rating": 4,
+    "title": "Solid value",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-06-17"
+  },
+  {
+    "id": "r0140",
+    "productId": "p037",
+    "userName": "Morgan",
+    "rating": 4,
+    "title": "Nice upgrade",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-08-25"
+  },
+  {
+    "id": "r0141",
+    "productId": "p038",
+    "userName": "Parker",
+    "rating": 5,
+    "title": "My new favorite",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-11-22"
+  },
+  {
+    "id": "r0142",
+    "productId": "p038",
+    "userName": "Quinn",
+    "rating": 4,
+    "title": "Exactly what I needed",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-10-22"
+  },
+  {
+    "id": "r0143",
+    "productId": "p038",
+    "userName": "Taylor",
+    "rating": 5,
+    "title": "My new favorite",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2025-01-29"
+  },
+  {
+    "id": "r0144",
+    "productId": "p038",
+    "userName": "Sage",
+    "rating": 4,
+    "title": "Solid value",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2024-11-16"
+  },
+  {
+    "id": "r0145",
+    "productId": "p039",
+    "userName": "Rowan",
+    "rating": 4,
+    "title": "Good but not perfect",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2024-11-27"
+  },
+  {
+    "id": "r0146",
+    "productId": "p039",
+    "userName": "Parker",
+    "rating": 5,
+    "title": "Good but not perfect",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-09-04"
+  },
+  {
+    "id": "r0147",
+    "productId": "p039",
+    "userName": "Riley",
+    "rating": 5,
+    "title": "Works as advertised",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-08-04"
+  },
+  {
+    "id": "r0148",
+    "productId": "p039",
+    "userName": "Riley",
+    "rating": 4,
+    "title": "Better than expected",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-08-17"
+  },
+  {
+    "id": "r0149",
+    "productId": "p040",
+    "userName": "Riley",
+    "rating": 5,
+    "title": "Solid value",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2024-11-14"
+  },
+  {
+    "id": "r0150",
+    "productId": "p040",
+    "userName": "Jamie",
+    "rating": 5,
+    "title": "Works as advertised",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-12-15"
+  },
+  {
+    "id": "r0151",
+    "productId": "p040",
+    "userName": "Robin",
+    "rating": 4,
+    "title": "Surprisingly premium",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2024-12-07"
+  },
+  {
+    "id": "r0152",
+    "productId": "p041",
+    "userName": "Elliot",
+    "rating": 5,
+    "title": "Nice upgrade",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-04-05"
+  },
+  {
+    "id": "r0153",
+    "productId": "p041",
+    "userName": "Jamie",
+    "rating": 4,
+    "title": "Works as advertised",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2024-12-16"
+  },
+  {
+    "id": "r0154",
+    "productId": "p042",
+    "userName": "Skyler",
+    "rating": 4,
+    "title": "My new favorite",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-11-22"
+  },
+  {
+    "id": "r0155",
+    "productId": "p042",
+    "userName": "Robin",
+    "rating": 5,
+    "title": "My new favorite",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-04-16"
+  },
+  {
+    "id": "r0156",
+    "productId": "p042",
+    "userName": "Skyler",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-07-12"
+  },
+  {
+    "id": "r0157",
+    "productId": "p042",
+    "userName": "Alex",
+    "rating": 5,
+    "title": "Works as advertised",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-02-27"
+  },
+  {
+    "id": "r0158",
+    "productId": "p043",
+    "userName": "Quinn",
+    "rating": 5,
+    "title": "Works as advertised",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-07-26"
+  },
+  {
+    "id": "r0159",
+    "productId": "p043",
+    "userName": "Sam",
+    "rating": 4,
+    "title": "Would buy again",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-01-24"
+  },
+  {
+    "id": "r0160",
+    "productId": "p043",
+    "userName": "Parker",
+    "rating": 5,
+    "title": "Good but not perfect",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2025-05-06"
+  },
+  {
+    "id": "r0161",
+    "productId": "p043",
+    "userName": "Skyler",
+    "rating": 5,
+    "title": "Great for daily use",
+    "body": "It does the job and looks good, though I’d love one extra feature. Still happy overall.",
+    "createdAt": "2024-12-15"
+  },
+  {
+    "id": "r0162",
+    "productId": "p044",
+    "userName": "Drew",
+    "rating": 4,
+    "title": "Great for daily use",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-01-17"
+  },
+  {
+    "id": "r0163",
+    "productId": "p044",
+    "userName": "Elliot",
+    "rating": 4,
+    "title": "Would buy again",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-11-10"
+  },
+  {
+    "id": "r0164",
+    "productId": "p045",
+    "userName": "Robin",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2024-12-10"
+  },
+  {
+    "id": "r0165",
+    "productId": "p045",
+    "userName": "Jordan",
+    "rating": 5,
+    "title": "Works as advertised",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-03-11"
+  },
+  {
+    "id": "r0166",
+    "productId": "p046",
+    "userName": "Sam",
+    "rating": 5,
+    "title": "Great for daily use",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-01-17"
+  },
+  {
+    "id": "r0167",
+    "productId": "p046",
+    "userName": "Jordan",
+    "rating": 5,
+    "title": "Exactly what I needed",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-07-17"
+  },
+  {
+    "id": "r0168",
+    "productId": "p046",
+    "userName": "Harper",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-04-08"
+  },
+  {
+    "id": "r0169",
+    "productId": "p046",
+    "userName": "Jamie",
+    "rating": 5,
+    "title": "Would buy again",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-03-14"
+  },
+  {
+    "id": "r0170",
+    "productId": "p047",
+    "userName": "Sam",
+    "rating": 5,
+    "title": "Exactly what I needed",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-08-30"
+  },
+  {
+    "id": "r0171",
+    "productId": "p047",
+    "userName": "Sage",
+    "rating": 5,
+    "title": "Works as advertised",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-01-28"
+  },
+  {
+    "id": "r0172",
+    "productId": "p047",
+    "userName": "Parker",
+    "rating": 3,
+    "title": "Solid value",
+    "body": "Great for everyday use. The details feel thoughtful and it performs consistently.",
+    "createdAt": "2025-01-21"
+  },
+  {
+    "id": "r0173",
+    "productId": "p047",
+    "userName": "Casey",
+    "rating": 5,
+    "title": "Exactly what I needed",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2024-11-28"
+  },
+  {
+    "id": "r0174",
+    "productId": "p048",
+    "userName": "Drew",
+    "rating": 4,
+    "title": "Comfortable and well made",
+    "body": "Shipping was quick and everything arrived in good shape. The quality feels consistent with the price.",
+    "createdAt": "2025-09-22"
+  },
+  {
+    "id": "r0175",
+    "productId": "p048",
+    "userName": "Quinn",
+    "rating": 4,
+    "title": "Would buy again",
+    "body": "I’ve used it for a week and it’s been reliable. The finish is nicer than I expected.",
+    "createdAt": "2024-12-09"
+  },
+  {
+    "id": "r0176",
+    "productId": "p048",
+    "userName": "Avery",
+    "rating": 4,
+    "title": "Would buy again",
+    "body": "Nice build quality and the instructions were clear. I’d recommend it to friends.",
+    "createdAt": "2025-03-27"
+  },
+  {
+    "id": "r0177",
+    "productId": "p048",
+    "userName": "Drew",
+    "rating": 4,
+    "title": "Better than expected",
+    "body": "Comfortable right out of the box and easy to set up. No weird quirks so far.",
+    "createdAt": "2025-07-17"
+  }
+]

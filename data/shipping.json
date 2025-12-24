@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ship_standard",
+    "name": "Standard Shipping",
+    "etaDays": "5–7 business days",
+    "priceUSD": 5.99,
+    "description": "Reliable delivery with tracking."
+  },
+  {
+    "id": "ship_express",
+    "name": "Express Shipping",
+    "etaDays": "2–3 business days",
+    "priceUSD": 12.99,
+    "description": "Faster delivery for when you need it soon."
+  },
+  {
+    "id": "ship_overnight",
+    "name": "Overnight",
+    "etaDays": "1 business day",
+    "priceUSD": 24.99,
+    "description": "Next-business-day delivery to most areas."
+  },
+  {
+    "id": "ship_pickup",
+    "name": "Store Pickup",
+    "etaDays": "Ready in 2 hours",
+    "priceUSD": 0.0,
+    "description": "Pick up at a nearby pickup point."
+  }
+]

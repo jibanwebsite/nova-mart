@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en" class="h-full">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A production-quality eCommerce demo built with HTML, Tailwind CDN, and vanilla JavaScript. Works without a server.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="NovaMart — Offline-ready eCommerce Demo">
+<meta property="og:description" content="A production-quality eCommerce demo built with HTML, Tailwind CDN, and vanilla JavaScript. Works without a server.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/placeholder-product.svg">
+<meta property="og:url" content="index.html">
+<link rel="icon" href="assets/logo.svg">
+<title>NovaMart — Offline-ready eCommerce Demo</title>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          brand: {
+            50: '#eff6ff',
+            100: '#dbeafe',
+            200: '#bfdbfe',
+            300: '#93c5fd',
+            400: '#60a5fa',
+            500: '#3b82f6',
+            600: '#2563eb',
+            700: '#1d4ed8',
+            800: '#1e40af',
+            900: '#1e3a8a',
+            950: '#172554'
+          }
+        }
+      }
+    }
+  }
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  /* Minimal utilities missing from CDN core in some environments */
+  .line-clamp-1{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1}
+  .line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+  @media (prefers-reduced-motion: reduce){html:focus-within{scroll-behavior:auto}*,*::before,*::after{animation-duration:0.001ms!important;animation-iteration-count:1!important;transition-duration:0.001ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+  <div id="app-header"></div>
+
+  <main id="main" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <section class="rounded-3xl border border-slate-200/70 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden">
+  <div class="grid lg:grid-cols-2 gap-0">
+    <div class="p-8 sm:p-10">
+      <p class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-brand-700 dark:text-brand-300">
+        <span class="w-2.5 h-2.5 rounded-full bg-brand-600"></span> Offline-ready demo store
+      </p>
+      <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold tracking-tight" data-i18n="home.heroTitle">Everything you want, offline-ready.</h1>
+      <p class="mt-3 text-base text-slate-600 dark:text-slate-300" data-i18n="home.heroSubtitle">
+        A production-quality eCommerce demo built with HTML, Tailwind CDN, and vanilla JS—no server required.
+      </p>
+
+      <div class="mt-6 flex flex-wrap items-center gap-3">
+        <a href="pages/shop.html" class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold focus:outline-none focus:ring-2 focus:ring-brand-400" data-i18n="home.ctaShop">Browse the shop</a>
+        <a href="pages/admin-login.html" class="px-5 py-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/70 dark:border-slate-800 font-extrabold hover:bg-slate-50 dark:hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-400">Admin demo</a>
+      </div>
+
+      <div class="mt-6 grid sm:grid-cols-3 gap-3">
+        <div class="rounded-2xl border border-slate-200/70 dark:border-slate-800 bg-slate-50 dark:bg-slate-800 p-4">
+          <p class="text-sm font-extrabold">40+ products</p>
+          <p class="mt-1 text-xs text-slate-600 dark:text-slate-300">Seed data across 7 categories</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200/70 dark:border-slate-800 bg-slate-50 dark:bg-slate-800 p-4">
+          <p class="text-sm font-extrabold">Cart → Checkout</p>
+          <p class="mt-1 text-xs text-slate-600 dark:text-slate-300">Coupons, tax, shipping estimates</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200/70 dark:border-slate-800 bg-slate-50 dark:bg-slate-800 p-4">
+          <p class="text-sm font-extrabold">Admin CRUD</p>
+          <p class="mt-1 text-xs text-slate-600 dark:text-slate-300">Local import/export & analytics</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative bg-gradient-to-br from-brand-500 to-emerald-500 p-8 sm:p-10">
+      <div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_20%_20%,white,transparent_40%),radial-gradient(circle_at_80%_30%,white,transparent_35%),radial-gradient(circle_at_50%_80%,white,transparent_40%)]"></div>
+      <div class="relative rounded-3xl bg-white/15 ring-1 ring-white/20 p-6 sm:p-8">
+        <p class="text-white/90 font-extrabold">Test accounts</p>
+        <div class="mt-4 grid gap-3">
+          <div class="rounded-2xl bg-white/10 ring-1 ring-white/15 p-4 text-white">
+            <p class="text-sm font-extrabold">User</p>
+            <p class="mt-1 text-sm">user@demo.com / User123</p>
+          </div>
+          <div class="rounded-2xl bg-white/10 ring-1 ring-white/15 p-4 text-white">
+            <p class="text-sm font-extrabold">Admin</p>
+            <p class="mt-1 text-sm">admin@demo.com / Admin123</p>
+          </div>
+        </div>
+        <p class="mt-4 text-xs text-white/80">Tip: Toggle dark mode, currency, and language in the header.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mt-10">
+  <div class="flex items-center justify-between gap-4">
+    <h2 class="text-xl font-extrabold">Categories</h2>
+    <a href="pages/shop.html" class="text-sm font-semibold text-brand-700 hover:text-brand-800 dark:text-brand-300 dark:hover:text-brand-200 focus:outline-none focus:ring-2 focus:ring-brand-400 rounded-lg px-1">View all</a>
+  </div>
+  <div id="categories-grid" class="mt-4"></div>
+</section>
+
+<section class="mt-10">
+  <div class="flex items-center justify-between gap-4">
+    <h2 class="text-xl font-extrabold" data-i18n="home.featured">Featured picks</h2>
+    <a href="pages/shop.html?sort=rating_desc" class="text-sm font-semibold text-brand-700 hover:text-brand-800 dark:text-brand-300 dark:hover:text-brand-200 focus:outline-none focus:ring-2 focus:ring-brand-400 rounded-lg px-1">Top rated</a>
+  </div>
+  <div id="featured-grid" class="mt-4"></div>
+</section>
+
+<section class="mt-10 rounded-3xl border border-slate-200/70 dark:border-slate-800 bg-white dark:bg-slate-900 p-8">
+  <div class="flex flex-wrap items-center justify-between gap-4">
+    <div class="min-w-0">
+      <h2 class="text-xl font-extrabold">Newsletter (mock)</h2>
+      <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">Just a UI flourish—no emails are sent.</p>
+    </div>
+    <form class="flex flex-wrap items-center gap-2" onsubmit="event.preventDefault(); window.ECOM?.ui?.toast('success','Thanks! (demo)')">
+      <label class="sr-only" for="nl">Email</label>
+      <input id="nl" type="email" required class="rounded-2xl border border-slate-200/70 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-400" placeholder="you@example.com">
+      <button class="px-5 py-3 rounded-2xl bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900 font-extrabold hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-brand-400">Subscribe</button>
+    </form>
+  </div>
+</section>
+  </main>
+
+  <div id="app-footer"></div>
+  <div id="app-overlays"></div>
+
+  <noscript>
+    <div class="max-w-2xl mx-auto my-10 p-6 rounded-2xl bg-rose-50 text-rose-900 border border-rose-200">
+      This demo requires JavaScript to run.
+    </div>
+  </noscript>
+
+  <script src="js/utils.js" defer></script>
+<script src="js/storage.js" defer></script>
+<script src="js/state.js" defer></script>
+<script src="js/data-embedded.js" defer></script>
+<script src="js/api.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/currency.js" defer></script>
+<script src="js/ui.js" defer></script>
+<script src="js/router.js" defer></script>
+<script src="js/components.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/pages/home.js" defer></script>
+</body>
+</html>

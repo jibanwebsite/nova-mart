@@ -1,0 +1,40 @@
+{
+  "defaultRate": 0.07,
+  "rules": [
+    {
+      "country": "US",
+      "rate": 0.07,
+      "label": "Estimated sales tax"
+    },
+    {
+      "country": "CA",
+      "rate": 0.05,
+      "label": "GST estimate"
+    },
+    {
+      "country": "GB",
+      "rate": 0.2,
+      "label": "VAT estimate"
+    },
+    {
+      "country": "DE",
+      "rate": 0.19,
+      "label": "VAT estimate"
+    },
+    {
+      "country": "FR",
+      "rate": 0.2,
+      "label": "VAT estimate"
+    },
+    {
+      "country": "ES",
+      "rate": 0.21,
+      "label": "VAT estimate"
+    },
+    {
+      "country": "AU",
+      "rate": 0.1,
+      "label": "GST estimate"
+    }
+  ]
+}
